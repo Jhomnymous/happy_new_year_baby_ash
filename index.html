@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy New Year, My Baby Ash</title>
+<meta name="claude:search" content="A romantic Happy New Year 2027 page for a girlfriend. Midnight sky with aurora glow, fireworks and heart-shaped bursts, city skyline, wishes, promises and an envelope that opens to a love letter. Navy, violet, rose and champagne gold. Like a luxury greeting card.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bgfix" aria-hidden="true"><div class="aur a"></div><div class="aur b"></div><div class="aur c"></div><div id="stars"></div><i class="shoot"></i><i class="shoot" style="top:22%;left:92%;animation-delay:3.5s"></i></div>
+<canvas id="fw" aria-hidden="true"></canvas>
+<div id="hearts" aria-hidden="true"></div>
+
+<main>
+  <section class="hero">
+    <svg class="moon" viewBox="0 0 200 130" aria-hidden="true">
+      <defs><radialGradient id="mg" cx="40%" cy="35%"><stop offset="0" stop-color="#fff8e4"/><stop offset="1" stop-color="#f4cd84"/></radialGradient></defs>
+      <circle cx="100" cy="68" r="46" fill="url(#mg)"/><circle cx="120" cy="52" r="38" fill="#150f3a"/>
+      <path d="M34 28l3 9 9 3-9 3-3 9-3-9-9-3 9-3zM168 22l2 7 7 2-7 2-2 7-2-7-7-2 7-2z" fill="#f4cd84"/>
+    </svg>
+    <p class="eyebrow">Welcome</p>
+    <h1>Happy New Year, My Baby Ash!</h1>
+    <div class="year">2027</div>
+    <div class="orn"><i></i>♥<i></i></div>
+    <p class="hint">scroll down, I made this for you ↓</p>
+    <svg class="sky" id="sky" viewBox="0 0 400 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  </section>
+<!--
+  <section class="reveal"><div class="wrap">
+    <svg viewBox="0 0 220 160" style="width:min(250px,70vw)" aria-hidden="true">
+      <g class="toast l" style="--r:12deg"><path d="M62 28h46l-6 54c-1 10-8 17-17 17s-16-7-17-17z" fill="rgba(255,255,255,.14)" stroke="#f4cd84" stroke-width="3"/><path d="M66 52h38l-3 30c-1 8-7 13-16 13s-15-5-16-13z" fill="#f4cd84" opacity=".8"/><path d="M85 99v36M65 137h40" stroke="#f4cd84" stroke-width="4" stroke-linecap="round"/></g>
+      <g class="toast r" style="--r:-12deg"><path d="M112 28h46l-6 54c-1 10-8 17-17 17s-16-7-17-17z" fill="rgba(255,255,255,.14)" stroke="#ff8fab" stroke-width="3"/><path d="M116 52h38l-3 30c-1 8-7 13-16 13s-15-5-16-13z" fill="#ff8fab" opacity=".75"/><path d="M135 99v36M115 137h40" stroke="#ff8fab" stroke-width="4" stroke-linecap="round"/></g>
+      <circle class="bub" cx="80" cy="70" r="2.5" fill="#fff" style="animation-delay:0s"/><circle class="bub" cx="92" cy="76" r="2" fill="#fff" style="animation-delay:1s"/><circle class="bub" cx="130" cy="70" r="2.5" fill="#fff" style="animation-delay:.5s"/><circle class="bub" cx="142" cy="76" r="2" fill="#fff" style="animation-delay:1.6s"/>
+      <path d="M110 14l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff"/><circle cx="92" cy="12" r="2" fill="#f4cd84"/><circle cx="130" cy="10" r="2" fill="#ff8fab"/>
+    </svg>
+    <h2>Here’s to us</h2>
+    <p>Another year behind us, and I would choose every single day of it with you again.</p>
+  </div></section>
+
+  <section class="reveal"><div class="wrap">
+    <p class="eyebrow">My wishes</p><h2>For you, this year</h2>
+    <div class="wishes">
+      <div class="wish glass" style="--i:1"><em>☀</em><div><b>JOY</b><span>May your days be full of laughter that reaches your eyes.</span></div></div>
+      <div class="wish glass" style="--i:2"><em>☾</em><div><b>PEACE</b><span>May your heart feel light and your mind feel calm.</span></div></div>
+      <div class="wish glass" style="--i:3"><em>★</em><div><b>DREAMS</b><span>May everything you’re working toward finally come true.</span></div></div>
+      <div class="wish glass" style="--i:4"><em>♥</em><div><b>US</b><span>May we keep growing together, one happy moment at a time.</span></div></div>
+    </div>
+  </div></section>
+
+  <section class="reveal"><div class="wrap">
+    <p class="eyebrow">2027</p><h2>My promises to you</h2>
+    <ul class="prom">
+      <li style="--i:1">To listen first, and love always.</li>
+      <li style="--i:2">To make time for us, even on the busiest days.</li>
+      <li style="--i:3">To cheer louder than anyone for your dreams.</li>
+      <li style="--i:4">To make you smile every single day.</li>
+    </ul>
+  </div></section>
+
+  <section class="reveal"><div class="wrap">
+    <p class="eyebrow">One last thing</p><h2>A letter for you</h2>
+    <p>Tap the envelope</p>
+    <button class="env" id="env" aria-expanded="false" aria-controls="letter" aria-label="Open the love letter">
+      <div class="bk"></div><div class="note">For you ♥</div><div class="fr"></div><div class="fl"></div><div class="seal">♥</div>
+    </button>
+    <div class="letter" id="letter">
+      <div class="paper">
+        <p>My Baby Ash,</p>
+        <p>Thank you for being my calm, my laughter, and my favorite person. Thank you kasi dumating ka sa buhay ko and one of the best gift and part of my 2026.</p>
+        <p>I’m not perfect, but I promise to keep choosing you everytime, in the good days and the hard ones.You have a special place in my heart na I won't ever forget.</p>
+        <p>Whatever this new year brings to us, I want you beside me. Mahal na mahal kita palagi.
+        </p>
+        <div class="sign">Happy New Year, Baby Ash!</div>
+      </div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="big">With all my love</div><p>Happy New Year Baby Ash!♥</p></footer>
+<button class="fab" id="fab" aria-label="Launch fireworks">✨ Fireworks</button>
+
+-->
+
+<script src="script.js"></script>
+</body>
+</html>
